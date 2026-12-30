@@ -1,4 +1,2 @@
-streamlit
-docxtpl
-pypandoc
-
+streamlit>=1.30
+docxtpl>=0.16
